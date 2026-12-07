@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Box{
+            width: 400px;
+            height: 400px;
+            background-color: rgb(129, 125, 125);
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="Box"></div>
+
+    <button onclick="document.querySelector('.Box').style.backgroundColor='red'">Turn div Red</button>
+    <button onclick="document.querySelector('.Box').style.backgroundColor='grey'">Default</button>
+    <button onclick="document.querySelector('.Box').style.backgroundColor='blue'">Turn div Blue</button>
+
+</body>
+</html>
